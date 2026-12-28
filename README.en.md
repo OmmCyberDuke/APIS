@@ -2,7 +2,7 @@
 
 **1.6.2.0** · Windows x64 · Godot 4.8 · English and Hungarian
 
-[Windows download](#windows-download) · [Controls](#controls) · [Godot project](#godot-project) · [Magyar](README.md)
+[Watch the 90-second 4K tour](https://drive.google.com/file/d/1MPlQG4aQTIlXIlml1fOaUDF8pzVeFVC5/view) · [Windows download](#windows-download) · [Controls](#controls) · [Godot project](#godot-project) · [Magyar](README.md)
 
 ![A honey bee carrying pollen on the landing board](images/bee.jpg)
 
@@ -16,11 +16,26 @@ APIS is an interactive 3D natural history exhibit. You control the camera and th
 
 ## Windows download
 
-The [v1.6.2 release](https://github.com/OmmCyberDuke/APIS/releases/tag/v1.6.2) includes the portable Windows build in two parts. Allow about 8 GB of free space for the parts and extracted folder. Use 64-bit Windows with a GPU that supports Godot's Forward+ renderer.
+Use 64-bit Windows with a GPU that supports Godot’s Forward+ renderer. Allow about 8 GB of free space for the full ZIP and extracted folder.
+
+### Google Drive
+
+Choose one download. The ZIP contains the same **Apis.exe** along with the illustrated guide, the insect and flower albums, and license notices.
+
+| Download | Size | Getting started |
+| --- | --- | --- |
+| [Full package · ZIP](https://drive.google.com/file/d/1Tbxe4aEOGFJ0eTppQSFGSIBZec8cJd_P/view) | 3.14 GB | Extract the entire folder and run **Apis.exe**. Open **Utmutato.html** for the illustrated guide. |
+| [Standalone Apis.exe](https://drive.google.com/file/d/10P8QdQsAc19QiWyOg15167NX4L4BchHn/view) | 3.44 GB | Save the file to your computer and run it. The entire world and in-app species notes are included. |
+
+The first launch can take half a minute or more. Press **F5** and select English at the top right. **F3** starts the tour and **Tab** opens the illustrated view selector.
+
+### Download from GitHub
+
+The [v1.6.2 release](https://github.com/OmmCyberDuke/APIS/releases/tag/v1.6.2) offers the same full ZIP in two parts. Skip this section if you downloaded the program from Drive.
 
 1. Download [part 1](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2/Apis-1.6.2-Program-Windows-x64.zip.001) and [part 2](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2/Apis-1.6.2-Program-Windows-x64.zip.002) to **the same folder**. Keep the filenames.
 2. Open the `.zip.001` file in [7-Zip](https://www.7-zip.org/) and extract the entire folder.
-3. Start **Apis.exe**. The first launch can take half a minute or more. Press F5 and select English at the top right. Open **Utmutato.html** for the illustrated guide. The program and both field guides work offline.
+3. Run **Apis.exe** in the extracted folder.
 
 If you have Python 3.9 or later, save the [download helper](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2/prepare_apis.py) in a writable folder and run the following command there. It downloads, joins and verifies the ZIP. Existing parts are read locally. You can extract the finished ZIP in Windows Explorer.
 
@@ -29,10 +44,18 @@ py -3 prepare_apis.py
 ```
 
 <details>
-<summary>SHA-256 of the joined ZIP</summary>
+<summary>SHA-256 checksums for the Windows downloads</summary>
+
+**Apis-1.6.2-Program-Windows-x64.zip**
 
 ```text
 8848477d1a4b3fbe8fa88d904ab55386a9f94b01150d79a4e3bb3156aac120d1
+```
+
+**Apis.exe**
+
+```text
+d1851e2e34b1a37df3c993abd0fccf10ff18b45f827ca9715ba952a1d4c58e25
 ```
 
 [Checksums for individual downloads](downloads.sha256)

@@ -2,7 +2,7 @@
 
 **1.6.2.0** · Windows x64 · Godot 4.8 · Magyar és angol menü
 
-[Windows letöltés](#letöltés-windowsra) · [Irányítás](#irányítás) · [Godot-projekt](#a-godot-projekt) · [English](README.en.md)
+[4K-s bejárás · 90 mp](https://drive.google.com/file/d/1MPlQG4aQTIlXIlml1fOaUDF8pzVeFVC5/view) · [Windows letöltés](#letöltés-windowsra) · [Irányítás](#irányítás) · [Godot-projekt](#a-godot-projekt) · [English](README.en.md)
 
 ![Virágport szállító háziméh a kaptár röpdeszkáján](images/bee.jpg)
 
@@ -16,11 +16,26 @@ Az APIS szabadon bejárható 3D-s természetrajzi bemutató. Te irányítod a ka
 
 ## Letöltés Windowsra
 
-A [v1.6.2 kiadás](https://github.com/OmmCyberDuke/APIS/releases/tag/v1.6.2) két fájlban tartalmazza a hordozható Windows-csomagot. Az első indításhoz 64 bites Windows, a Godot Forward+ megjelenítőjét támogató videokártya és körülbelül 8 GB szabad tárhely ajánlott.
+64 bites Windows és a Godot Forward+ megjelenítőjét támogató videokártya szükséges. A teljes csomag letöltéséhez és kicsomagolásához körülbelül 8 GB szabad tárhelyet ajánlunk.
+
+### Google Drive
+
+Elég az egyik fájlt letöltened. A ZIP ugyanazt az **Apis.exe** fájlt tartalmazza a képes útmutatóval, a rovar- és virágalbummal, valamint a licencekkel együtt.
+
+| Letöltés | Méret | Indítás |
+| --- | --- | --- |
+| [Teljes csomag · ZIP](https://drive.google.com/file/d/1Tbxe4aEOGFJ0eTppQSFGSIBZec8cJd_P/view) | 3,14 GB | Bontsd ki a teljes mappát, majd indítsd el az **Apis.exe** fájlt. A képes útmutatót az **Utmutato.html** fájlban találod. |
+| [Önálló Apis.exe](https://drive.google.com/file/d/10P8QdQsAc19QiWyOg15167NX4L4BchHn/view) | 3,44 GB | Mentsd a gépedre, majd indítsd el. A teljes bejárható világ és a programon belüli fajleírások ebben is elérhetők. |
+
+Az első betöltés fél percig vagy tovább is eltarthat. Az **F3** elindítja a körutat, a **Tab** megnyitja a képes helyszínválasztót.
+
+### Letöltés a GitHubról
+
+A [v1.6.2 kiadás](https://github.com/OmmCyberDuke/APIS/releases/tag/v1.6.2) ugyanezt a teljes ZIP-et kínálja két részben. Ha a Drive-ról már letöltötted a programot, ezt a részt kihagyhatod.
 
 1. Mentsd a [ZIP első részét](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2/Apis-1.6.2-Program-Windows-x64.zip.001) és a [második részét](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2/Apis-1.6.2-Program-Windows-x64.zip.002) **ugyanabba a mappába**. Hagyd meg a fájlneveket.
 2. Nyisd meg a `.zip.001` fájlt a [7-Zip](https://www.7-zip.org/) programmal és bontsd ki a teljes mappát.
-3. Indítsd el az **Apis.exe** fájlt. Az első betöltés eltarthat fél percig vagy tovább. A képes útmutató az **Utmutato.html** fájlban érhető el. A két album és a program internet nélkül is használható.
+3. Indítsd el a kicsomagolt mappában az **Apis.exe** fájlt.
 
 Ha van Python 3.9 vagy újabb a gépeden, a [letöltő](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2/prepare_apis.py) önállóan is használható. Mentsd egy írható mappába és onnan indítsd az alábbi paranccsal. Letölti, összefűzi és ellenőrzi a ZIP-et. A meglévő részeket helyben olvassa. A kész ZIP-et a Windows Intézővel is kibonthatod.
 
@@ -29,10 +44,18 @@ py -3 prepare_apis.py
 ```
 
 <details>
-<summary>A teljes ZIP SHA-256 ellenőrző összege</summary>
+<summary>A Windows-fájlok SHA-256 ellenőrző összegei</summary>
+
+**Apis-1.6.2-Program-Windows-x64.zip**
 
 ```text
 8848477d1a4b3fbe8fa88d904ab55386a9f94b01150d79a4e3bb3156aac120d1
+```
+
+**Apis.exe**
+
+```text
+d1851e2e34b1a37df3c993abd0fccf10ff18b45f827ca9715ba952a1d4c58e25
 ```
 
 A részek és az adatcsomagok külön is [ellenőrizhetők](downloads.sha256).
