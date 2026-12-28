@@ -1,0 +1,96 @@
+config_version=5
+
+[application]
+config/name="Apis"
+config/version="1.6.2.0"
+config/icon="res://ui/icon.svg"
+config/description="Méhcsalád, rétszéli élővilág és föld alatti termeszfészek"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+boot_splash/show_image=false
+boot_splash/bg_color=Color(0.055, 0.079, 0.068, 1)
+run/max_fps=60
+
+[display]
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/window_width_override=1600
+window/size/window_height_override=900
+window/stretch/mode="canvas_items"
+window/stretch/mode.movie="viewport"
+window/size/viewport_width.movie=3840
+window/size/viewport_height.movie=2160
+window/stretch/aspect="expand"
+window/dpi/allow_hidpi=true
+window/vsync/vsync_mode=1
+
+[input_devices]
+buffering/agile_event_flushing=true
+
+[editor]
+movie_writer/video_quality=0.984
+movie_writer/mix_rate=48000
+
+[shader_globals]
+
+apis_lane_from={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+apis_lane_to={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+apis_nectar={
+"type": "vec3",
+"value": Vector3(0.43, -0.07, 0)
+}
+apis_gather={
+"type": "vec3",
+"value": Vector3(0, -180, 0)
+}
+apis_walk={
+"type": "vec3",
+"value": Vector3(0, -180, 0)
+}
+apis_pile={
+"type": "vec3",
+"value": Vector3(0, -180, 0)
+}
+apis_alight={
+"type": "vec3",
+"value": Vector3(0, -180, 0)
+}
+apis_shutter={
+"type": "float",
+"value": 0.0
+}
+apis_fauna_time={
+"type": "float",
+"value": 0.0
+}
+apis_time={
+"type": "float",
+"value": 0.0
+}
+
+[rendering]
+occlusion_culling/use_occlusion_culling=true
+renderer/rendering_method="forward_plus"
+rendering_device/driver.windows="vulkan"
+textures/default_filters/anisotropic_filtering_level=4
+anti_aliasing/quality/msaa_3d=1
+anti_aliasing/quality/screen_space_aa=0
+anti_aliasing/quality/use_taa=true
+lights_and_shadows/directional_shadow/size=8192
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+lights_and_shadows/positional_shadow/atlas_size=4096
+lights_and_shadows/positional_shadow/soft_shadow_filter_quality=2
+environment/ssao/fadeout_from=300.0
+environment/ssao/fadeout_to=900.0
+environment/ssao/quality=3
+environment/ssao/half_size=false
+environment/glow/upscale_mode=1
+camera/depth_of_field/depth_of_field_bokeh_shape=2
+camera/depth_of_field/depth_of_field_bokeh_quality=2
+textures/vram_compression/import_s3tc_bptc=true
