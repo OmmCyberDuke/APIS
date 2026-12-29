@@ -1,18 +1,36 @@
 # APIS · Hive in the Meadow
 
-**1.6.2.0** · Windows x64 · Godot 4.8 · English and Hungarian
+**Android 1.6.2-a9** · **Windows 1.6.2.0** · Godot 4.8 · English and Hungarian
 
-[Watch the 90-second 4K tour](https://drive.google.com/file/d/1MPlQG4aQTIlXIlml1fOaUDF8pzVeFVC5/view) · [Windows download](#windows-download) · [Controls](#controls) · [Godot project](#godot-project) · [Magyar](README.md)
+[Watch the 90-second 4K tour](https://drive.google.com/file/d/1MPlQG4aQTIlXIlml1fOaUDF8pzVeFVC5/view) · [Android APK](#android-download) · [Windows download](#windows-download) · [Windows controls](#controls) · [Godot project](#godot-project) · [Magyar](README.md)
 
 ![A honey bee carrying pollen on the landing board](images/bee.jpg)
 
 Follow a worker bee over a wildflower meadow to the landing board. Move close to the right wall of the hive to see the honey super and the brood below it. On the other side of the meadow, a trail leads into a termite mound, past the fungus gardens and down to the queen's chamber.
 
-APIS is an interactive 3D natural history exhibit. You control the camera and the animals go about their day. Press **F3** to take a 90-second guided tour.
+APIS is an interactive 3D natural history exhibit. You control the camera and the animals go about their day. For a 90-second tour, tap the play button on Android or press **F3** on Windows.
 
 | The meadow | Queen and workers | European mantis |
 | --- | --- | --- |
 | ![Meadow](images/meadow.jpg) | ![Bees](images/queen.jpg) | ![Mantis](images/mantis.jpg) |
+
+## Android download
+
+**[Android APK · 433 MB](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2-a9/APIS-1.6.2-a9-Android-arm64.apk)** · [Illustrated guide in Hungarian · PDF](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2-a9/APIS-Android-utmutato.pdf) · [Release notes and checksums](https://github.com/OmmCyberDuke/APIS/releases/tag/v1.6.2-a9)
+
+On a **64-bit ARM** phone or tablet, download just the APK. Open it from Downloads and select **Install** or **Update**. The app works offline. To switch to English, open the settings icon in the top right and choose **Hang és nyelv → Language → English**.
+
+Use the left stick to move, the arrows on the right to change height and two fingers to zoom. Movement starts at 50% speed. Swipe up to look down. You can change both settings under **Controls**.
+
+Open **Explore → Insects** and tap the **i** icon for the banded demoiselle. Choose **Visit** for the whole insect or **Macro** for a close-up.
+
+| Species card | Visit | Macro |
+| --- | --- | --- |
+| ![Banded demoiselle information](images/android-card.png) | ![The damselfly on a leaf](images/android-visit.png) | ![Close-up of the damselfly’s eye](images/android-macro.png) |
+
+*Captured from the a9 APK running on an Android 14 emulator.* If an insect appears incomplete, choose **Display → Insect rendering → Compatible**.
+
+See the [Android Godot project](Android/README.md#english) to edit the mobile edition.
 
 ## Windows download
 
@@ -64,6 +82,8 @@ d1851e2e34b1a37df3c993abd0fccf10ff18b45f827ca9715ba952a1d4c58e25
 
 ## Controls
 
+**Windows** · [Touch controls on Android](#android-download)
+
 | Action | Control |
 | --- | --- |
 | Look around | Move the mouse. Right-click to switch between free look and the pointer. |
@@ -80,6 +100,8 @@ d1851e2e34b1a37df3c993abd0fccf10ff18b45f827ca9715ba952a1d4c58e25
 For free flight, try **Balanced** with **Automatic** 3D resolution. For close-ups, try **Maximum**. The interface stays sharp at lower 3D resolutions.
 
 ## Godot project
+
+[Android project and export template](Android/README.md#english) · The steps below cover the **Windows project**.
 
 The repository includes scenes, scripts, shaders, menus and audio. The larger meshes and textures ship in two release archives. Clone the repository or extract the GitHub source archive, then run this command from the project root.
 

@@ -1,18 +1,36 @@
 # APIS · Kaptár a réten
 
-**1.6.2.0** · Windows x64 · Godot 4.8 · Magyar és angol menü
+**Android 1.6.2-a9** · **Windows 1.6.2.0** · Godot 4.8 · Magyar és angol menü
 
-[4K-s bejárás · 90 mp](https://drive.google.com/file/d/1MPlQG4aQTIlXIlml1fOaUDF8pzVeFVC5/view) · [Windows letöltés](#letöltés-windowsra) · [Irányítás](#irányítás) · [Godot-projekt](#a-godot-projekt) · [English](README.en.md)
+[4K-s bejárás · 90 mp](https://drive.google.com/file/d/1MPlQG4aQTIlXIlml1fOaUDF8pzVeFVC5/view) · [Android APK](#letöltés-androidra) · [Windows letöltés](#letöltés-windowsra) · [Windows-irányítás](#irányítás) · [Godot-projekt](#a-godot-projekt) · [English](README.en.md)
 
 ![Virágport szállító háziméh a kaptár röpdeszkáján](images/bee.jpg)
 
 Repülj át a pipacsok fölött, keress egy virágporral hazatérő méhet, és kövesd a kaptár bejáratáig. A fa oldalához közelítve láthatóvá válik a méztér és a fiasítás. A rét szélén a termeszvár járatain át a gombakertekhez és a királynő kamrájához juthatsz el.
 
-Az APIS szabadon bejárható 3D-s természetrajzi bemutató. Te irányítod a kamerát. Az állatok közben önállóan mozognak. Az **F3** másfél perces vezetett körutat indít.
+Az APIS szabadon bejárható 3D-s természetrajzi bemutató. Te irányítod a kamerát. Az állatok közben önállóan mozognak. A másfél perces körutat Androidon a lejátszás gombbal, Windowson az **F3** billentyűvel indíthatod.
 
 | A rét a kaptárral | A méhanya és a dolgozók | Az imádkozó sáska |
 | --- | --- | --- |
 | ![Rét](images/meadow.jpg) | ![Méhanya](images/queen.jpg) | ![Imádkozó sáska](images/mantis.jpg) |
+
+## Letöltés Androidra
+
+**[Android APK · 433 MB](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2-a9/APIS-1.6.2-a9-Android-arm64.apk)** · [Képes útmutató · PDF](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2-a9/APIS-Android-utmutato.pdf) · [Kiadási jegyzetek és ellenőrző összegek](https://github.com/OmmCyberDuke/APIS/releases/tag/v1.6.2-a9)
+
+A **64 bites ARM** telefonra vagy táblagépre csak az APK-t töltsd le. Nyisd meg a Letöltések mappából, majd válaszd a **Telepítés** vagy a **Frissítés** gombot. A verziószámot a **Kijelző** lapon találod. Az alkalmazás internetkapcsolat nélkül is használható.
+
+A bal oldali karral haladhatsz, a jobb oldali nyilakkal emelkedhetsz és süllyedhetsz. Húzd szét két ujjad a nagyításhoz. Kezdetben a mozgás sebessége 50%, és felfelé húzva lefelé nézel. Mindkettőt módosíthatod az **Irányítás** lapon.
+
+Próbáld ki a **Felfedezés → Rovarok** lapon a sávos szitakötőt. Koppints az **i** jelre, majd válassz a két nézet közül.
+
+| A faj adatlapja | Megnézem | Makró |
+| --- | --- | --- |
+| ![A sávos szitakötő adatlapja](images/android-card.png) | ![A teljes szitakötő egy levélen](images/android-visit.png) | ![A szitakötő szeme közelről](images/android-macro.png) |
+
+*A képek az a9-es APK futása közben, Android 14-es emulátoron készültek.* Ha egy rovar részben hiányzik, válaszd a **Kijelző → Rovarok megjelenítése → Kompatibilis** beállítást.
+
+A mobilváltozat szerkesztéséhez lásd az [androidos Godot-projektet](Android/README.md).
 
 ## Letöltés Windowsra
 
@@ -64,6 +82,8 @@ A részek és az adatcsomagok külön is [ellenőrizhetők](downloads.sha256).
 
 ## Irányítás
 
+**Windows** · [Érintéses irányítás Androidon](#letöltés-androidra)
+
 | Művelet | Irányítás |
 | --- | --- |
 | Körülnézés és kurzor | Egérmozgatás, jobb kattintás a váltáshoz |
@@ -80,6 +100,8 @@ A részek és az adatcsomagok külön is [ellenőrizhetők](downloads.sha256).
 Barangoláshoz próbáld ki az **Egyenletes** profilt **Automatikus** 3D felbontással. Makrófotókhoz a **Maximális** profil adja a legtöbb részletet. A kezelőfelület élessége független a 3D felbontástól.
 
 ## A Godot-projekt
+
+[Android-projekt és exportsablon](Android/README.md) · Az alábbi lépések a **Windows-projektre** vonatkoznak.
 
 A tárolóban találod a jelenetet, a kódot, az árnyalókat, a menüket és a hangokat. A nagy modellek és textúrák két adatcsomagban vannak. A GitHub **Source code** archívumának kibontása vagy a klónozás után a projekt gyökeréből futtasd a következő parancsot.
 

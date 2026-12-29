@@ -1,0 +1,413 @@
+APIS 1.6.2.0   •   Kaptár a réten
+Felhasznált képek, anyagok és modellek
+
+APIS Android 1.6.2-a3   •   Mobilváltozat
+
+A jelenetek és a megfigyelőhelyek az APIS 1.6.2 változatából készültek, érintéses kezeléssel, külön mobilos részletességi fokozatokkal és állítható felbontással.
+
+Android érintés / InputEventRunnable.java
+Godot 4.8 stable. A motor MIT-licence a Godot Engine licencfájljában olvasható.
+Az APIS az ujj felemelése előtt még egyszer átadja az Androidtól kapott utolsó érintési pozíciókat. A motor az azonos pontokat kihagyja.
+https://github.com/godotengine/godot/blob/4.8-stable/platform/android/java/lib/src/main/java/org/godotengine/godot/input/InputEventRunnable.java
+
+Android OpenGL / GLSurfaceView.java
+Copyright (C) 2008 The Android Open Source Project
+Godot 4.8 stable, Apache License 2.0. A teljes licenc a Godot Engine „Third-party licences” dokumentumában található.
+Az APIS módosítása megőrzi a rajzfelület megszűnésének jelzését, ha az alkalmazás egy képkocka megjelenítése közben kerül háttérbe és vissza.
+https://github.com/godotengine/godot/blob/4.8-stable/platform/android/java/lib/src/main/java/org/godotengine/godot/gl/GLSurfaceView.java
+Modified for APIS Android to retain pending surface loss until consumed by GLThread.
+
+APIS 1.6.1   •   Mozgás és megfigyelés
+
+A méhek útvonalát és a lábak lépésváltását a program számítja. A közeli felvételeken a lábvégek helyét a lép, illetve a deszka felszínéhez igazítja. A járás szemléltető közelítés. A valódi méhek a felület és az irányváltás függvényében többféle lábsorrendet használnak.
+
+Honey bee behaviours within the hive: Insights from long-term video analysis
+https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0247323
+Honeybees Prefer to Steer on a Smooth Wall With Tetrapod Gaits
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5930183/
+
+A kaptár jobb oldali fala a megfigyeléshez félrehúzódik. A térképen látható metszet ugyanannak a kaptárnak a belseje. A felületre vetített fajnevek, az irányjelző és a belső fény a tájékozódást szolgálják.
+
+A kéreg új változatához a lent felsorolt CC0-felvételeket használtuk. A törzsek domborzata, a kéreg illesztése, a közeli térhatás és az ütközőfelületek a szimulációban készültek. Külön köszönet a Poly Haven alkotóinak, köztük Charlotte Baglioninak (Jolcham Oak Bark 01, Bark Willow 02 és Sakura Bark), Dimitrios Savvának (Pine Bark), Rob Tuytelnek és Rico Cilliersnek (Fir Tree 01).
+
+APIS 1.6   •   A rovarok 3D-modelljei és képi forrásai
+
+A szimuláció nagyítható modelljei több részletességi fokozatban készültek. Az összetett szem apró felületeit az anyagmodell rajzolja ki. A nyúlványok és szőrszálak egy része térbeli geometria. A modellek alakját, textúráját és mozgását természetfotók és terepi filmek alapján alakítottuk ki. A felvételekhez alább találsz hivatkozásokat.
+
+Insects360   •   Az ETH Zürich gyűjteményének térbeli felmérései
+
+Biocommunication Group, ETH Zürich · Entomological Collection, ETH Zürich
+https://biocommunication.org/en/insects360/3d-scans/
+https://biocommunication.org/en/about-this-website/
+
+Az alábbi három felmérés és az APIS-ban felhasznált átdolgozásaik licence a Creative Commons Nevezd meg! – Így add tovább! 4.0 Nemzetközi (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Kacsafarkú szender · Macroglossum stellatarum
+https://biocommunication.org/en/insects360/3d-scans/the-hummingbird-hawk-moth-macroglossum-stellatarum/
+
+Imádkozó sáska · Mantis religiosa
+https://biocommunication.org/en/insects360/3d-scans/the-european-mantis-mantis-religiosa/
+
+Csíkos pajzsospoloska · Graphosoma italicum
+https://biocommunication.org/en/insects360/3d-scans/the-minstrel-bug-graphosoma-italicum/
+
+Az eredeti felmérésekből testfelületeket és anyagmintákat dolgoztunk fel. Az átdolgozás része a háló egyes részeinek kiválasztása, tájolása és méretezése, az egyszerűsített változat, a mozgó testrészek illesztése, a szemek, a finom felszíni részletek, a szőrzet és az árnyékolás. A felvételekhez használt testtartás és mozgás az APIS saját animációja.
+
+Anyagminták   •   Wikimedia Commons
+
+A hivatkozott eredetiket saját 3D-felületekre vetítettük. A képrészletek kiválasztását, tükrözését, az UV-koordináták illesztését, a színkorrekciót, a fényáteresztést és a fényességet az APIS modelljei és árnyalói határozzák meg.
+
+Fecskefarkú lepke és nappali pávaszem
+© Didier Descouens · Muséum de Toulouse · CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:(MHNT)_Papilio_machaon_-_Ch%C4%99ciny_(Mazovie)_-_Poland_-_male_dorsal.jpg
+https://commons.wikimedia.org/wiki/File:(MHNT)_Papilio_machaon_-_Ch%C4%99ciny_(Mazovie)_-_Poland_-_male_ventral.jpg
+https://commons.wikimedia.org/wiki/File:Paon-du-jour_MHNT_CUT_2013_3_14_Cahors_Dos.jpg
+https://commons.wikimedia.org/wiki/File:Paon-du-jour_MHNT_CUT_2013_3_14_Cahors_Ventre.jpg
+
+Közönséges boglárka
+© Vítězslav Maňák · CC BY-SA 3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Polyommatus_icarus_SLU.JPG
+https://commons.wikimedia.org/wiki/File:Polyommatus_icarus_SLU_(ventral).JPG
+
+Imádkozó sáska · A fej színmintája
+© Fedaro · CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/wiki/File:Mantis_religiosa_Head.jpg
+
+Vörös katona-szitakötő · Elülső és oldalsó nézet
+© André Karwath (Aka) · CC BY-SA 2.5
+https://creativecommons.org/licenses/by-sa/2.5/
+https://commons.wikimedia.org/wiki/File:Sympetrum_sanguineum_-_front_(aka).jpg
+https://commons.wikimedia.org/wiki/File:Sympetrum_sanguineum_-_side_(aka).jpg
+
+Európai lódarázs · A fej színmintája
+© H. Zell · CC BY-SA 3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Vespa_crabro_head_01.jpg
+
+Az eredeti alkotások licence a fent jelzett változat. Az APIS ezen anyagokra épülő, módosított rovarmodelljei és anyagmintái CC BY-SA 4.0 alatt használhatók. Ez a jelölés a felsorolt átdolgozásokra vonatkozik. A hivatkozott szerzők és intézmények a saját felméréseik és fényképeik készítői.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Megfigyelési jegyzék   •   Fényképek és mozgóképek
+
+Minden fajnál az első hivatkozás természetfotóra, a második mozgóképre mutat. A forrásfilmek az alak, a testtartás és a mozdulatok ellenőrzését szolgálták. A körút az APIS saját 3D-jelenetében készült.
+
+01   Fecskefarkú lepke · Papilio machaon
+https://commons.wikimedia.org/wiki/File:Papilio.machaon.jpg
+https://commons.wikimedia.org/wiki/File:Papilio_machaon_-_2018-07-13.webm
+
+02   Nappali pávaszem · Aglais io
+https://commons.wikimedia.org/wiki/File:Aglais_io_macrophoto.jpg
+https://commons.wikimedia.org/wiki/File:European_Peacock_(Aglais_io)_butterflies_sunbathing.webm
+
+03   Közönséges boglárka · Polyommatus icarus
+https://commons.wikimedia.org/wiki/File:Polyommatus_icarus_closeup.jpg
+https://commons.wikimedia.org/wiki/File:Icarusblauwtje_zit_te_zonnen-5231760.webm
+
+04   Kacsafarkú szender · Macroglossum stellatarum
+https://commons.wikimedia.org/wiki/File:2015-07-27_18-26-28_Macroglossum-stellatarum.jpg
+https://commons.wikimedia.org/wiki/File:Hummingbird_hawk-moth_(Macroglossum_stellatarum).webm
+
+05   Kék fadongó · Xylocopa violacea
+https://commons.wikimedia.org/wiki/File:Xylocopa_violacea%2C_Greece2.jpg
+https://commons.wikimedia.org/wiki/File:Xylocopa_violacea_male_-_2012-10-23.webm
+
+06   Aranyos rózsabogár · Cetonia aurata
+https://commons.wikimedia.org/wiki/File:Cetonia_Aurata_Head.jpg
+https://commons.wikimedia.org/wiki/File:Rose_chafer_food_intake_1.webm
+
+07   Csíkos pajzsospoloska · Graphosoma italicum
+https://commons.wikimedia.org/wiki/File:Graphosoma-italicum.jpg
+https://www.youtube.com/watch?v=i8ePjPBe_14
+
+08   Imádkozó sáska · Mantis religiosa
+https://commons.wikimedia.org/wiki/File:Mantis_religiosa_Head.jpg
+https://commons.wikimedia.org/wiki/File:Praying_mantis_(Mantis_religiosa)_in_Quebec.webm
+
+09   Zöld lombszöcske · Tettigonia viridissima
+https://commons.wikimedia.org/wiki/File:Tettigonia_viridissima_closeup.jpg
+https://commons.wikimedia.org/wiki/File:Tettigonia_viridissima_--_Gr%C3%BCnes_Heupferd_--_Great_Green_Bush-cricket.webm
+
+10   Vörös katona-szitakötő · Sympetrum sanguineum
+https://commons.wikimedia.org/wiki/File:Sympetrum_sanguineum_-_front_(aka).jpg
+https://commons.wikimedia.org/wiki/File:Sympetrum_sanguineum.ogv
+
+11   Sávos szitakötő · Calopteryx splendens
+https://commons.wikimedia.org/wiki/File:Calopteryx_splendens%2C_male.jpg
+https://commons.wikimedia.org/wiki/File:Calopteryx_splendens_(male).ogv
+
+12   Európai lódarázs · Vespa crabro
+https://commons.wikimedia.org/wiki/File:Vespa_crabro_head_01.jpg
+https://commons.wikimedia.org/wiki/File:European_hornet_(Vespa_crabro)_stripping_bark.webm
+
+13   Verőköltő bodobács · Pyrrhocoris apterus
+https://commons.wikimedia.org/wiki/File:Pyrrhocoris_apterus_macro.jpg
+https://commons.wikimedia.org/wiki/File:Fire_bug.ogv
+
+14   Nagy szarvasbogár · Lucanus cervus
+https://commons.wikimedia.org/wiki/File:Lucanus_cervus_m1.jpg
+https://commons.wikimedia.org/wiki/File:Stag_Beetle_(Lucanus_cervus).webm
+
+15   Hétpettyes katicabogár · Coccinella septempunctata
+https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_(head).JPG
+https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata.ogv
+
+16   Bogáncslepke · Vanessa cardui
+https://commons.wikimedia.org/wiki/File:Closeup_of_Painted_Lady_(Vanessa_cardui).jpg
+https://commons.wikimedia.org/wiki/File:Painted_lady_butterfly_(Vanessa_cardui)_in_February.webm
+
+17   Ékfoltos zengőlégy · Episyrphus balteatus
+https://commons.wikimedia.org/wiki/File:Episyrphus_balteatus_-_head_close-up_(aka).jpg
+https://commons.wikimedia.org/wiki/File:Episyrphus_balteatus.ogv
+
+18   Földi poszméh · Bombus terrestris
+https://commons.wikimedia.org/wiki/File:Bombus_terrestris_head_in_detail.jpg
+https://commons.wikimedia.org/wiki/File:Earth_bumblebee_01(js).webm
+
+19   Háziméh · Apis mellifera
+https://commons.wikimedia.org/wiki/File:Honeybee_apis_mellifera_macro.jpg
+https://commons.wikimedia.org/wiki/File:Honey_bee_takes_off_in_ultra_slow_motion.webm
+
+20   Gombatermesztő termesz · Macrotermes michaelseni
+https://commons.wikimedia.org/wiki/File:Macrotermes_michaelseni.jpg
+https://www.youtube.com/watch?v=uMr7BQBW52U
+
+Bogáncslepke (Vanessa cardui)
+
+Mindkét felvétel © Didier Descouens. A lefényképezett példány a Muséum de Toulouse gyűjteményében található. Azonosítója MHNT CUT 2013 3 14. A forrás a Wikimedia Commons.
+
+Vanessa cardui MHNT CUT 2013 3 14 Pontfaverger-Moronvilliers Dos
+https://commons.wikimedia.org/wiki/File:Vanessa_cardui_MHNT_CUT_2013_3_14_Pontfaverger-Moronvilliers_Dos.jpg
+
+Vanessa cardui MHNT CUT 2013 3 14 Pontfaverger-Moronvilliers Ventre
+https://commons.wikimedia.org/wiki/File:Vanessa_cardui_MHNT_CUT_2013_3_14_Pontfaverger-Moronvilliers_Ventre.jpg
+
+Mindkét eredeti fénykép és a feldolgozott szárnyminta licence a Creative Commons Nevezd meg! – Így add tovább! 4.0 Nemzetközi (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+A szárnyak felső és alsó oldalán az eredeti képek megfelelő részeit a térbeli szárnyfelületekre illesztettük. A megvilágítás, a színek, az áttetszőség és a mozgás a jelenethez igazodnak. Az így feldolgozott szárnyábrázolásra a programban, a képeken és a filmben is a CC BY-SA 4.0 érvényes. Továbbadáskor tartsd meg a szerzőt, a forrásokat és a licenchivatkozást, valamint jelöld a módosításokat.
+
+Növényzet és panoráma
+
+A rét növényi modelljeihez és anyagaihoz felhasznált Poly Haven felmérések és minták CC0 alatt érhetők el.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Grass Medium 01   ·   Rob Tuytel, Rico Cilliers
+https://polyhaven.com/a/grass_medium_01
+
+Grass Medium 02   ·   Rico Cilliers
+https://polyhaven.com/a/grass_medium_02
+
+Dandelion 01   ·   Rob Tuytel, Rico Cilliers
+https://polyhaven.com/a/dandelion_01
+
+Nettle Plant   ·   Rob Tuytel, Rico Cilliers
+https://polyhaven.com/a/nettle_plant
+
+Weed Plant 02   ·   Rob Tuytel, Rico Cilliers
+https://polyhaven.com/a/weed_plant_02
+
+Shrub Sorrel 01   ·   Rico Cilliers
+https://polyhaven.com/a/shrub_sorrel_01
+
+Flower Ursinia   ·   Jenelle van Heerden, Rico Cilliers
+https://polyhaven.com/a/flower_ursinia
+
+Meadow 2   ·   Sergej Majboroda
+https://polyhaven.com/a/meadow_2
+
+Anyagminták
+
+Rough Wood, Bark Brown 01, Metal Plate 02   ·   Rob Tuytel
+https://polyhaven.com/a/rough_wood
+https://polyhaven.com/a/bark_brown_01
+https://polyhaven.com/a/metal_plate_02
+
+Wood Peeling Paint Weathered   ·   Dimitrios Savva, Rob Tuytel
+https://polyhaven.com/a/wood_peeling_paint_weathered
+
+Leafy Grass   ·   Charlotte Baglioni
+https://polyhaven.com/a/leafy_grass
+
+Wood096   ·   ambientCG, CC0
+https://ambientcg.com/a/Wood096
+
+A program a Godot Engine 4.8, a Lora és a Manrope betűcsaládok felhasználásával készült. Licencük külön szövegfájlokban olvasható a Licencek mappában. A környezeti hangok alapfelvételei a Sound eszközzel készültek.
+
+A 3D-s műhely és az 1.3-as változat új részletei
+
+A Blender 4.5.18 LTS-ben készültek a szőrzet térbeli szálai, a láb és a nyelv finom részletei, a szárnykapcsolás, a virágok és a kaptár felületei. A képtár 34 önálló állóképét a Cycles renderelte. A bejárható szimulátor és a bemutatófilm a Godot megjelenítőjét használja.
+https://www.blender.org/download/lts/4-5/
+
+A makrofotókat és az alábbi vizsgálatokat formai és méretbeli támpontként használtam. A megfigyelt arányok egyedenként eltérhetnek.
+
+A háziméh feje és a szem szőrei
+https://idtools.org/tools/1033/images/Apis_mellifera_anterior_TMG.jpg
+https://cbid.gatech.edu/wp-content/uploads/2018/05/Amador_2017_Bioinspir._Biomim._12_026015.pdf
+
+Hátsó láb, gyűjtőkosár, szárnyak és nyelv
+https://ajas.ubt.edu.al/study-on-morphometric-traits-of-the-albanian-bees/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8385348/
+https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202004383
+https://www.mdpi.com/2075-4450/12/9/762
+
+A poszméhek összetett szeme és a zengőlégy
+https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.70635
+https://www.insectweek.org/discover-insects/true-flies/marmalade-hoverfly-2/
+
+A margaréta, a búzavirág, a réti here, a vadmurok és a réti boglárka
+https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/plants/wild-flowers/oxeye-daisy/
+https://www.rhs.org.uk/plants/46174/centaurea-cyanus/details
+https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/red-clover
+https://www.kew.org/plants/wild-carrot
+https://growwild.kew.org/plants/meadow-buttercup
+https://www.cam.ac.uk/research/news/why-buttercups-reflect-yellow-on-chins
+
+A rétszél és a föld alatti fészek   •   1.4
+
+Az új állatokat, a vadvirágokat, az agyagjáratokat és a gombakerteket a projekt saját eljárásai rajzolják ki. A mintázatok, a szőrszálak, a tüskék és a térbeli formák szemléltető rekonstrukciók. Az 1.6-os változatban a mókus a tölgyön közlekedik, a törpeegér és a keleti sün rövid útvonalakon jár a talajon. A fészek fénye megfigyelőfény, neszei mesterséges, felerősített hanghatások.
+
+A Macrotermes michaelseni fészkének elhelyezkedése és szerkezete
+https://www.cambridge.org/core/journals/international-journal-of-tropical-insect-science/article/abs/structure-of-mature-mounds-of-the-termite-macrotermes-michaelseni-in-kenya/51E5B29E97DB74BE9EE18EB7546B0049
+https://documents.epfl.ch/users/m/mp/mpottera/public/SuperS09/CS5_Termites_Mounds/Physiological%20and%20Biochemical%20Zoology.pdf#page=2
+https://bg.copernicus.org/articles/20/4029/2023/index.html
+https://ssr.princeton.edu/sites/g/files/toruqf2946/files/documents/phd14-petersen.pdf#page=87
+
+A törpeegér és a keleti sün
+https://www.wildlifetrusts.org/wildlife-explorer/mammals/harvest-mouse
+https://real-eod.mtak.hu/13475/1/AkademiaiKiado_002663.pdf#page=40
+
+A négy vadvirág botanikai támpontjai
+https://terra.hu/haznov/html/Campanula.patula.html
+https://terra.hu/haznov/htm/Dianthus.deltoides.html
+https://www.fs.usda.gov/pnw/pubs/pnw_gtr817.pdf#page=67
+https://webdisk.maltawildplants.com/CRYO/Silene_vulgaris_subsp_vulgaris_detailed.php
+
+Az erdőszél emlősei
+
+A vörös mókus eredeti hálója a Mint CC0 1.0 gyűjteményéből származik.
+https://mint.gg/free-3d-models/collection/forest-and-woodland-animals
+https://creativecommons.org/publicdomain/zero/1.0/
+https://mint.gg/free-3d-models/red-squirrel
+
+A Blenderben módosított testformát külön szemhéj, szaruhártya, orr, bajusz és többrétegű szőrzet egészíti ki.
+
+Szőrzetanyagok • iNaturalist Open Data
+https://registry.opendata.aws/inaturalist-open-data/
+
+Az alábbi felvételek egyes területeiből szín- és szőrzetmintákat vettünk át. A mintákat a modellek felületére illesztettük, színben és részletességben módosítottuk, majd saját textúrákkal és térbeli szőrszálakkal ötvöztük. A felhasználás nem jelent szerzői vagy intézményi jóváhagyást.
+Creative Commons CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Sciurus vulgaris • iNaturalist @terolinjama
+https://www.inaturalist.org/photos/103045908
+Sciurus vulgaris • iNaturalist @murielle3
+https://www.inaturalist.org/photos/60496860
+
+Törpeegér és keleti sün • természetfotók az összehasonlításhoz
+
+Micromys minutus • © Demian Hiß • iNaturalist @demianhiss • CC BY 4.0
+https://www.inaturalist.org/photos/329211307
+https://creativecommons.org/licenses/by/4.0/
+
+Erinaceus roumanicus • iNaturalist @rustamtut • CC0 1.0
+https://www.inaturalist.org/photos/518087120
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Termeszkatona és termeszvár • természetfotók az összehasonlításhoz
+
+Macrotermes michaelseni • termeszkatona
+© Wilderness Safaris Botswana - Conservation Team • @wilderness_botswana • CC BY 4.0
+https://www.inaturalist.org/photos/48137066
+https://creativecommons.org/licenses/by/4.0/
+
+Macrotermes michaelseni • a termeszvár külső képe
+@annmcpete • CC0 1.0
+https://www.inaturalist.org/photos/609761480
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Mozgási referenciák
+
+Vörös mókus
+https://commons.wikimedia.org/wiki/File:Red_Squirrel_(Sciurus_vulgaris).webm
+
+Törpeegér
+https://commons.wikimedia.org/wiki/File:2012-09-12_17-04-00-Micromys_minutus-part2.ogv
+
+Sün · A mozgás összevetéséhez a nyugati sün közeli rokonként szolgált.
+https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_-_dkrb(2).webm
+https://commons.wikimedia.org/wiki/File:Footage_of_Erinaceus_europaeus.webm
+
+Arányok és viselkedés
+https://www.wildlifeonline.me.uk/animals/article/squirrel-behaviour-locomotion
+https://commons.wikimedia.org/wiki/File:The_Last_Hazelnut_(6466917887).jpg
+https://commons.wikimedia.org/wiki/File:Tasty_Hazelnut_(15644892593).jpg
+
+Az egyben bejárható terület egy természetrajzi bemutató. A Macrotermes michaelseni afrikai fészke a közép-európai rét szélén külön bemutatómodellként szerepel. A járatrendszer hossza, a járható nyílás, a bevilágítás és az egyedek száma a megfigyeléshez igazodik. A fenti szakirodalom írja le az eredeti élőhelyet.
+
+Vadon élő növények • alaktani támpontok a térbeli modellekhez
+
+Évelő len  ·  Linum perenne
+https://www.rhs.org.uk/plants/10316/linum-perenne/details
+Szarvaskerep  ·  Lotus corniculatus
+https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/common-birds-foot-trefoil
+Mezei varfű  ·  Knautia arvensis
+https://naturblick.museumfuernaturkunde.berlin/species/portrait/296?lang=en
+Közönséges cickafark  ·  Achillea millefolium
+https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/yarrow
+Terjőke kígyószisz  ·  Echium vulgare
+https://www.wildlifetrusts.org/wildlife-explorer/wildflowers/vipers-bugloss
+
+Fák és cserjék • kéregfelületek, tűleveles hajtások és egy fiatal lombhullató fa
+
+Poly Haven  ·  CC0 1.0
+https://polyhaven.com/a/tree_small_02
+https://polyhaven.com/a/pine_tree_01
+https://polyhaven.com/a/fir_tree_01
+https://polyhaven.com/a/bark_willow_02
+https://polyhaven.com/a/jolcham_oak_bark_01
+https://polyhaven.com/a/pine_bark
+https://polyhaven.com/a/sakura_bark
+
+Nyírfakéreg  ·  CC0 Materials  ·  CC0 1.0
+https://cc0materials.com/materials/birch-bark
+https://creativecommons.org/publicdomain/zero/1.0/
+
+További réti virágok
+
+Mezei katáng · Cichorium intybus
+TERRA Alapítvány
+https://www.terra.hu/haznov/htm/Cichorium.intybus.html
+
+Erdei mályva · Malva sylvestris
+Royal Horticultural Society
+https://www.rhs.org.uk/plants/10799/malva-sylvestris/details
+
+Réti imola · Centaurea jacea
+Royal Horticultural Society
+https://www.rhs.org.uk/plants/42260/centaurea-jacea/details
+
+Mogyorós lednek · Lathyrus tuberosus
+University of Michigan
+https://climbers.lsa.umich.edu/lathyrus-tuberosus/
+
+Lila ökörfarkkóró · Verbascum phoeniceum
+TERRA Alapítvány
+https://terra.hu/haznov/htm/Verbascum.phoeniceum.html
+
+Festő pipitér · Anthemis tinctoria
+Royal Horticultural Society
+https://www.rhs.org.uk/plants/19863/anthemis-tinctoria/details
+
+Fehér mécsvirág · Silene latifolia
+Flora of Pennsylvania
+https://www.paenflowered.org/apgii/caryophyllales/caryophyllaceae/silene/silene-latifolia
+
+Takarmánybaltacim · Onobrychis viciifolia
+Royal Horticultural Society
+https://www.rhs.org.uk/plants/68206/onobrychis-viciifolia/details
