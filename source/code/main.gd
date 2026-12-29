@@ -23,8 +23,10 @@ var camera:Camera3D
 var still=preload("still.gd").new()
 var elapsed:=0.0
 var frame:=0
-var quality:=2
-var graphics=preload("graphics.gd").new()
+const Startup=preload("startup.gd")
+var startup
+var quality:=Startup.Graphics.DEFAULT_PROFILE
+var graphics=Startup.Graphics.new()
 var focused:=true
 var is_qa:=false
 var capture:=""
@@ -34,7 +36,7 @@ var limit:=36
 var args:=[]
 var prefer_fullscreen:=true
 var settings:=ConfigFile.new()
-var preferences:="user://apis.cfg"
+var preferences:=Startup.CONFIG
 var gallery:=""
 var sample_t:=0.0
 var save_clean:=false
@@ -69,16 +71,21 @@ func _ready():
 		if arg.begins_with("waypoints="):positions=arg.trim_prefix("waypoints=").split_floats(",")
 		if arg.begins_with("path="):at_time=clampf(float(arg.trim_prefix("path=")),0.,13.5)
 		if arg.begins_with("moment="):sample_t=float(arg.trim_prefix("moment="))
-	is_qa=not capture.is_empty() or not gallery.is_empty() or "selftest" in args
+	is_qa=Startup.test_run(args)
+	if is_qa:
+		# Reference captures deliberately keep their original native preset.
+		quality=2
+		graphics.resolution=-1
 	if is_qa and "render_timing" in args:render_probe=preload("render_probe.gd").new(get_viewport())
 	if is_qa and not proof_views.is_empty():start=proof_views[0]
 	bench="bench" in args
 	audio_test="with_sound" in args
 	if not is_qa:
-		read_options()
+		read_options(startup)
 		if prefer_fullscreen:DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
 		elif graphics.resolution>0:graphics.reframe(self,true)
 		else:DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_MAXIMIZED)
+		graphics.apply_scale(self)
 		graphics.pace(self)
 	elif "english" in args:graphics.locale="en"
 	if (not is_qa or "loading_test" in args) and DisplayServer.get_name()!="headless":
@@ -294,11 +301,16 @@ func start_ui():
 		checks=preload("checks.gd").new()
 		checks.begin(self)
 
-func read_options():
-	if settings.load(preferences)==OK:apply_options()
+func read_options(session=null):
+	if not session:
+		session=Startup.new()
+		session.load_options(preferences)
+	startup=session
+	settings=session.options
+	apply_options()
 
 func apply_options():
-	quality=clampi(int(settings.get_value("display","quality",2)),0,2)
+	quality=clampi(int(settings.get_value("display","quality",Startup.Graphics.DEFAULT_PROFILE)),0,2)
 	graphics.restore(settings,quality)
 	observer.dof=settings.get_value("display","focus",true)
 	observer.manual_speed=clampf(float(settings.get_value("camera","speed",1.)),.25,4.)
@@ -311,12 +323,15 @@ func apply_options():
 func store_options():
 	if is_qa:return
 	gather_options()
-	if settings.save(preferences)!=OK and ui:
+	if Startup.save(settings,preferences)==OK:
+		if startup:startup.pending_save=false
+	elif ui:
 		ui.notice("Settings could not be saved" if graphics.locale=="en" else "A beállításokat nem sikerült menteni")
 
 func gather_options():
 	if ui:graphics.fps=ui.show_fps
 	graphics.save(settings)
+	settings.set_value("display","startup_revision",Startup.REVISION)
 	settings.set_value("camera","speed",observer.manual_speed)
 	settings.set_value("camera","sensitivity",observer.sensitivity)
 	settings.set_value("display","quality",quality)
@@ -468,6 +483,10 @@ func detailed_photo():
 func _process(dt):
 	if preparing:return
 	if opening and frame>=4:
+		# Do not replace saved preferences if startup fails before the first scene.
+		if startup:
+			if startup.pending_save:store_options()
+			print("APIS display ",graphics.last_resolution," profile=",quality," cap=",graphics.limit," scale=",get_viewport().scaling_3d_scale)
 		opening.finish()
 		opening=null
 	if render_probe:render_probe.start()

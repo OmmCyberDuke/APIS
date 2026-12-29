@@ -546,7 +546,7 @@ func draw_credits():
 	var x=p.x+58.
 	var y=p.y+83.
 	label("Apis",x,y,44,IVORY,title)
-	label(ProjectSettings.get_setting("application/config/version","1.6.2.0")+either("    /    KAPTÁR A RÉTEN","    /    HIVE IN THE MEADOW"),x+132.,y-6.,17,GOLD,bold)
+	label(ProjectSettings.get_setting("application/config/version","1.6.3.0")+either("    /    KAPTÁR A RÉTEN","    /    HIVE IN THE MEADOW"),x+132.,y-6.,17,GOLD,bold)
 	circle_button("back",p+Vector2(1321.,63.),"close")
 	stroke(p+Vector2(56.,124.),p+Vector2(1332.,124.),SOFT,1.3)
 	label("A méh és a kaptár",x,y+101.,28,IVORY,title)

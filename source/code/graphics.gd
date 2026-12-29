@@ -10,15 +10,17 @@ const PRESETS=[
 	[2,1,1,1,0,1],
 	[3,2,2,2,1,1]]
 const MAX=[3,2,2,2,1,1]
-var profile:=2
-var values:Array=PRESETS[2].duplicate()
-var resolution:=-1
+const DEFAULT_PROFILE=1
+const DEFAULT_LINES=1080
+var profile:=DEFAULT_PROFILE
+var values:Array=PRESETS[DEFAULT_PROFILE].duplicate()
+var resolution:=DEFAULT_LINES
 var vsync:=true
 var limit:=60
 var fps:=false
 var markers:=true
 var locale:="hu"
-var atlas_size:=8192
+var atlas_size:=int(ProjectSettings.get_setting("rendering/lights_and_shadows/directional_shadow/size",4096))
 var last_shadow:=-1
 var last_resolution:=Vector2i.ZERO
 

@@ -1,6 +1,6 @@
 # APIS · Hive in the Meadow
 
-**Android 1.6.2-a9** · **Windows 1.6.2.0** · Godot 4.8 · English and Hungarian
+**Android 1.6.2-a9** · **Windows 1.6.3.0** · Godot 4.8 · English and Hungarian
 
 [Watch the 90-second 4K tour](https://drive.google.com/file/d/1MPlQG4aQTIlXIlml1fOaUDF8pzVeFVC5/view) · [Android APK](#android-download) · [Windows download](#windows-download) · [Windows controls](#controls) · [Godot project](#godot-project) · [Magyar](README.md)
 
@@ -34,6 +34,8 @@ See the [Android Godot project](Android/README.md#english) to edit the mobile ed
 
 ## Windows download
 
+APIS starts in **Full HD (1920 × 1080) with Balanced graphics**. The interface stays sharp on 4K displays. Press **F5** to adjust the 3D resolution, graphics quality and frame rate limit independently. APIS remembers your choices for the next launch.
+
 Use 64-bit Windows with a GPU that supports Godot’s Forward+ renderer. Allow about 8 GB of free space for the full ZIP and extracted folder.
 
 ### Google Drive
@@ -49,13 +51,13 @@ The first launch can take half a minute or more. Press **F5** and select English
 
 ### Download from GitHub
 
-The [v1.6.2 release](https://github.com/OmmCyberDuke/APIS/releases/tag/v1.6.2) offers the same full ZIP in two parts. Skip this section if you downloaded the program from Drive.
+The [v1.6.3 release](https://github.com/OmmCyberDuke/APIS/releases/tag/v1.6.3) offers the same full ZIP in two parts. Skip this section if you downloaded the program from Drive.
 
-1. Download [part 1](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2/Apis-1.6.2-Program-Windows-x64.zip.001) and [part 2](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2/Apis-1.6.2-Program-Windows-x64.zip.002) to **the same folder**. Keep the filenames.
+1. Download [part 1](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.3/Apis-1.6.3-Program-Windows-x64.zip.001) and [part 2](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.3/Apis-1.6.3-Program-Windows-x64.zip.002) to **the same folder**. Keep the filenames.
 2. Open the `.zip.001` file in [7-Zip](https://www.7-zip.org/) and extract the entire folder.
 3. Run **Apis.exe** in the extracted folder.
 
-If you have Python 3.9 or later, save the [download helper](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2/prepare_apis.py) in a writable folder and run the following command there. It downloads, joins and verifies the ZIP. Existing parts are read locally. You can extract the finished ZIP in Windows Explorer.
+If you have Python 3.9 or later, save the [download helper](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.3/prepare_apis.py) in a writable folder and run the following command there. It downloads, joins and verifies the ZIP. Existing parts are read locally. You can extract the finished ZIP in Windows Explorer.
 
 ```powershell
 py -3 prepare_apis.py
@@ -64,16 +66,16 @@ py -3 prepare_apis.py
 <details>
 <summary>SHA-256 checksums for the Windows downloads</summary>
 
-**Apis-1.6.2-Program-Windows-x64.zip**
+**Apis-1.6.3-Program-Windows-x64.zip**
 
 ```text
-8848477d1a4b3fbe8fa88d904ab55386a9f94b01150d79a4e3bb3156aac120d1
+3a3c19e26afc89e757f340243791f59ec43207ac9a265986806bc924d4a8ac25
 ```
 
 **Apis.exe**
 
 ```text
-d1851e2e34b1a37df3c993abd0fccf10ff18b45f827ca9715ba952a1d4c58e25
+cf99138c3a4a1531d0bc376f7456042075c2e13722c1b4de6b228258fc2dcd83
 ```
 
 [Checksums for individual downloads](downloads.sha256)
@@ -97,7 +99,20 @@ d1851e2e34b1a37df3c993abd0fccf10ff18b45f827ca9715ba952a1d4c58e25
 | Help and display | F1 and F5. Both panels have a language switch at the top right. |
 | Go home | Home |
 
-For free flight, try **Balanced** with **Automatic** 3D resolution. For close-ups, try **Maximum**. The interface stays sharp at lower 3D resolutions.
+### Startup and recovery
+
+If APIS closes unexpectedly or you have to force it to quit, you can choose how to restart before the meadow loads.
+
+- **Performance mode** · 720p, a 30 FPS limit and simpler lighting and shadows.
+- **Saved settings** · your previous resolution and graphics settings.
+
+Click a button or use the arrow keys and press Enter. Esc exits without saving. APIS saves your selection only after the meadow loads successfully.
+
+| Display and graphics · F5 | After an unexpected exit |
+| --- | --- |
+| ![Balanced graphics at a 3D resolution of 1920 × 1080](images/windows-settings-en.jpg) | ![Choose Performance mode or Saved settings](images/windows-recovery-en.jpg) |
+
+On upgrade, the old **Maximum + Automatic** default changes once to **Balanced + 1080p**. Custom detail levels, sound and control settings are kept. You can switch back to native resolution using F5. The 3D scene keeps the display aspect ratio and fits the available resolution.
 
 ## Godot project
 
@@ -109,7 +124,7 @@ The repository includes scenes, scripts, shaders, menus and audio. The larger me
 py -3 prepare_apis.py project
 ```
 
-The helper uses the Python standard library. It restores 688 data files and [checks all 1,231 project files](source.sha256). To work offline, place [asset archive 1](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2/APIS-1.6.2-Assets-01.zip) and [asset archive 2](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2/APIS-1.6.2-Assets-02.zip) in `downloads` and add `--offline` to the command.
+The helper uses the Python standard library. It restores 688 data files and [checks all 1,238 project files](source.sha256). To work offline, place [asset archive 1](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.3/APIS-1.6.3-Assets-01.zip) and [asset archive 2](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.3/APIS-1.6.3-Assets-02.zip) in `downloads` and add `--offline` to the command.
 
 Open [source/project.godot](source/project.godot) in Godot 4.8. Wait for the import, then press F5 to run the main scene. For Windows exports, place the Godot 4.8 templates `windows_release_x86_64.exe` and `windows_debug_x86_64.exe` under `tools/templates` and create the `build` folder. The export path is `build/Apis.exe`. The illustrated guide and albums are included in the Windows release.
 

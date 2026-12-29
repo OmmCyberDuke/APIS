@@ -40,7 +40,7 @@ func begin(app):
 	check(app.nest.hill.throat.layers==9 and app.nest.fill.light_cull_mask==8,"independent underground lights")
 	check(app.gallery=="" and root.visitors.meadow.has("daisy0"),"walking environment")
 	check(app.ambiance.enabled,"environmental sound")
-	check(ProjectSettings.get_setting("application/config/version","")=="1.6.2.0","application version")
+	check(ProjectSettings.get_setting("application/config/version","")=="1.6.3.0","application version")
 	var tread=app.ambiance.tread
 	check(tread.enabled and tread.channels.size()==9 and tread.bank.size()==18,"contact effect pool and PCM sample bank")
 	check(tread.cues.size()==3 and tread.ticks.size()==3,"one footstep timeline per mammal")

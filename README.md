@@ -1,6 +1,6 @@
 # APIS · Kaptár a réten
 
-**Android 1.6.2-a9** · **Windows 1.6.2.0** · Godot 4.8 · Magyar és angol menü
+**Android 1.6.2-a9** · **Windows 1.6.3.0** · Godot 4.8 · Magyar és angol menü
 
 [4K-s bejárás · 90 mp](https://drive.google.com/file/d/1MPlQG4aQTIlXIlml1fOaUDF8pzVeFVC5/view) · [Android APK](#letöltés-androidra) · [Windows letöltés](#letöltés-windowsra) · [Windows-irányítás](#irányítás) · [Godot-projekt](#a-godot-projekt) · [English](README.en.md)
 
@@ -34,6 +34,8 @@ A mobilváltozat szerkesztéséhez lásd az [androidos Godot-projektet](Android/
 
 ## Letöltés Windowsra
 
+Az APIS első indításkor **Full HD (1920 × 1080) felbontással és Egyenletes grafikával** indul. A menü 4K-s kijelzőn is éles marad. Az **F5** menüben külön állíthatod a 3D felbontást, a minőséget és az FPS-korlátot. A program a következő indításra megjegyzi a választásodat.
+
 64 bites Windows és a Godot Forward+ megjelenítőjét támogató videokártya szükséges. A teljes csomag letöltéséhez és kicsomagolásához körülbelül 8 GB szabad tárhelyet ajánlunk.
 
 ### Google Drive
@@ -49,13 +51,13 @@ Az első betöltés fél percig vagy tovább is eltarthat. Az **F3** elindítja 
 
 ### Letöltés a GitHubról
 
-A [v1.6.2 kiadás](https://github.com/OmmCyberDuke/APIS/releases/tag/v1.6.2) ugyanezt a teljes ZIP-et kínálja két részben. Ha a Drive-ról már letöltötted a programot, ezt a részt kihagyhatod.
+A [v1.6.3 kiadás](https://github.com/OmmCyberDuke/APIS/releases/tag/v1.6.3) ugyanezt a teljes ZIP-et kínálja két részben. Ha a Drive-ról már letöltötted a programot, ezt a részt kihagyhatod.
 
-1. Mentsd a [ZIP első részét](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2/Apis-1.6.2-Program-Windows-x64.zip.001) és a [második részét](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2/Apis-1.6.2-Program-Windows-x64.zip.002) **ugyanabba a mappába**. Hagyd meg a fájlneveket.
+1. Mentsd a [ZIP első részét](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.3/Apis-1.6.3-Program-Windows-x64.zip.001) és a [második részét](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.3/Apis-1.6.3-Program-Windows-x64.zip.002) **ugyanabba a mappába**. Hagyd meg a fájlneveket.
 2. Nyisd meg a `.zip.001` fájlt a [7-Zip](https://www.7-zip.org/) programmal és bontsd ki a teljes mappát.
 3. Indítsd el a kicsomagolt mappában az **Apis.exe** fájlt.
 
-Ha van Python 3.9 vagy újabb a gépeden, a [letöltő](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2/prepare_apis.py) önállóan is használható. Mentsd egy írható mappába és onnan indítsd az alábbi paranccsal. Letölti, összefűzi és ellenőrzi a ZIP-et. A meglévő részeket helyben olvassa. A kész ZIP-et a Windows Intézővel is kibonthatod.
+Ha van Python 3.9 vagy újabb a gépeden, a [letöltő](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.3/prepare_apis.py) önállóan is használható. Mentsd egy írható mappába és onnan indítsd az alábbi paranccsal. Letölti, összefűzi és ellenőrzi a ZIP-et. A meglévő részeket helyben olvassa. A kész ZIP-et a Windows Intézővel is kibonthatod.
 
 ```powershell
 py -3 prepare_apis.py
@@ -64,16 +66,16 @@ py -3 prepare_apis.py
 <details>
 <summary>A Windows-fájlok SHA-256 ellenőrző összegei</summary>
 
-**Apis-1.6.2-Program-Windows-x64.zip**
+**Apis-1.6.3-Program-Windows-x64.zip**
 
 ```text
-8848477d1a4b3fbe8fa88d904ab55386a9f94b01150d79a4e3bb3156aac120d1
+3a3c19e26afc89e757f340243791f59ec43207ac9a265986806bc924d4a8ac25
 ```
 
 **Apis.exe**
 
 ```text
-d1851e2e34b1a37df3c993abd0fccf10ff18b45f827ca9715ba952a1d4c58e25
+cf99138c3a4a1531d0bc376f7456042075c2e13722c1b4de6b228258fc2dcd83
 ```
 
 A részek és az adatcsomagok külön is [ellenőrizhetők](downloads.sha256).
@@ -97,7 +99,20 @@ A részek és az adatcsomagok külön is [ellenőrizhetők](downloads.sha256).
 | Súgó és grafika | F1 és F5. A jobb felső sarokban nyelvet is válthatsz. |
 | Visszatérés | Home |
 
-Barangoláshoz próbáld ki az **Egyenletes** profilt **Automatikus** 3D felbontással. Makrófotókhoz a **Maximális** profil adja a legtöbb részletet. A kezelőfelület élessége független a 3D felbontástól.
+### Indítás és helyreállítás
+
+Ha a program váratlanul leállt vagy be kellett zárnod, a következő indításkor még a rét betöltése előtt választhatsz.
+
+- **Takarékos mód** · 720p, legfeljebb 30 FPS, egyszerűbb fények és árnyékok.
+- **Mentett beállítások** · az előző felbontás és grafikai beállítások.
+
+Használd az egeret vagy a nyilakat és az Entert. Az Esc mentés nélkül kilép. A választás csak a rét sikeres betöltése után válik állandóvá.
+
+| Kijelző és grafika · F5 | Váratlan leállás után |
+| --- | --- |
+| ![Az Egyenletes profil 1920 × 1080-as 3D felbontással](images/windows-settings-hu.jpg) | ![A Takarékos mód és a mentett beállítások közötti választás](images/windows-recovery-hu.jpg) |
+
+Frissítéskor a régi **Maximális + Automatikus** gyári kombináció egyszer átáll **Egyenletes + 1080p** módra. Az egyedileg beállított részletesség, a hang és az irányítás megmarad. Az F5 menüben bármikor visszaválthatsz a teljes felbontásra. A 3D kép a kijelző képarányához és az elérhető felbontáshoz igazodik.
 
 ## A Godot-projekt
 
@@ -109,7 +124,7 @@ A tárolóban találod a jelenetet, a kódot, az árnyalókat, a menüket és a 
 py -3 prepare_apis.py project
 ```
 
-A segédprogram a Python szabványos könyvtárát használja. Az összesen 688 nagy fájlt visszahelyezi a projektbe, majd [mind az 1231 fájlt ellenőrzi](source.sha256). Kézi letöltéshez tedd az [első](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2/APIS-1.6.2-Assets-01.zip) és a [második](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2/APIS-1.6.2-Assets-02.zip) adatcsomagot a `downloads` könyvtárba, és add meg a `--offline` kapcsolót.
+A segédprogram a Python szabványos könyvtárát használja. Az összesen 688 nagy fájlt visszahelyezi a projektbe, majd [mind az 1238 fájlt ellenőrzi](source.sha256). Kézi letöltéshez tedd az [első](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.3/APIS-1.6.3-Assets-01.zip) és a [második](https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.3/APIS-1.6.3-Assets-02.zip) adatcsomagot a `downloads` könyvtárba, és add meg a `--offline` kapcsolót.
 
 Nyisd meg a [source/project.godot](source/project.godot) fájlt a Godot 4.8 szerkesztőben. Várd meg az importálást, majd az F5-tel indítsd a főjelenetet. A Windows-exporthoz a Godot 4.8 x86-64 sablonjait másold a `tools/templates` mappába `windows_release_x86_64.exe` és `windows_debug_x86_64.exe` néven. Hozd létre a `build` mappát. Az export helye `build/Apis.exe`. A kiadás útmutatója és albumai a kész Windows-csomag részei.
 

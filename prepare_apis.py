@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""APIS 1.6.2 • Fetch the original portable ZIP or restore the Godot data files.
+"""APIS 1.6.3 • Fetch the original portable ZIP or restore the Godot data files.
 Requires Python 3.9+ with only the standard library. No installation or program launch.
 Run without arguments for Windows, or with 'project' from the repository.
 """
@@ -12,16 +12,16 @@ import tempfile
 import urllib.request
 import zipfile
 
-BASE = "https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.2/"
-NAME = "Apis-1.6.2-Program-Windows-x64.zip"
-ZIP = (NAME, 3139728689, "8848477d1a4b3fbe8fa88d904ab55386a9f94b01150d79a4e3bb3156aac120d1")
+BASE = "https://github.com/OmmCyberDuke/APIS/releases/download/v1.6.3/"
+NAME = "Apis-1.6.3-Program-Windows-x64.zip"
+ZIP = (NAME, 3144368185, "3a3c19e26afc89e757f340243791f59ec43207ac9a265986806bc924d4a8ac25")
 PARTS = [
-    (NAME + ".001", 1610612736, "972cfa2eeb8a43cdfe0dd1e9d036a13976c0047be425d0b939e867cababf6159"),
-    (NAME + ".002", 1529115953, "7985f142142f23a02da2dc27738d009b2b9ae572f9a69b71c6da5f6572410b69"),
+    (NAME + ".001", 1610612736, "5b7f40e39e0086145124cdb501dee36f6894f42f08548287ef79c5208e5f6740"),
+    (NAME + ".002", 1533755449, "8a058b31e59591cf42b67f8b41494c69c9a448a2caff8b28ae3154c61d92bf56"),
 ]
 ASSETS = [
-    ("APIS-1.6.2-Assets-01.zip", 1170881044, "5ad844afc814c074db85ecee3005c6b1940c75693ad6e66651018523bfaa172e"),
-    ("APIS-1.6.2-Assets-02.zip", 1215893613, "8123b0e7b07342522729c452f02a81da727a7ffbac19fe1bd2452cb75c313843"),
+    ("APIS-1.6.3-Assets-01.zip", 1170881044, "5ad844afc814c074db85ecee3005c6b1940c75693ad6e66651018523bfaa172e"),
+    ("APIS-1.6.3-Assets-02.zip", 1215893613, "8123b0e7b07342522729c452f02a81da727a7ffbac19fe1bd2452cb75c313843"),
 ]
 ROOT = Path(__file__).resolve().parent
 BLOCK = 2 ** 20
@@ -58,7 +58,7 @@ def append_part(folder, info, target, offline):
     else:
         require(not offline, f"Missing part: {path}")
         print("Downloading", name, flush=True)
-        request = urllib.request.Request(BASE + name, headers={"User-Agent": "APIS-1.6.2"})
+        request = urllib.request.Request(BASE + name, headers={"User-Agent": "APIS-1.6.3"})
         stream = urllib.request.urlopen(request, timeout=120)
     done = 0
     h = hashlib.sha256()
@@ -111,7 +111,7 @@ def restore(folder, offline):
         value, name = entry.split("  ", 1)
         require(name not in manifest and name.startswith("source/"), name)
         manifest[name] = value
-    require(len(manifest) == 1231, "Incomplete version 1.6.2 manifest")
+    require(len(manifest) == 1238, "Incomplete version 1.6.3 manifest")
     restored = set()
     for archive in ASSETS:
         fn = prepare(folder, archive, [archive], offline)
@@ -140,7 +140,7 @@ def restore(folder, offline):
         dest = ROOT / name
         require(dest.resolve() == dest and dest.is_relative_to(ROOT / "source"), name)
         check_path(dest, value)
-    print("Verified all 1231 project files. Open source/project.godot in Godot 4.8.")
+    print("Verified all 1238 project files. Open source/project.godot in Godot 4.8.")
 
 
 def check_path(path, value):

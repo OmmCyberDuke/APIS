@@ -72,7 +72,7 @@ func _draw():
 	var inset=clampf(w*.061,62.,160.)
 	draw_texture_rect(MARK,Rect2(inset,44,48,48),false)
 	words(header,"A P I S",Vector2(inset+64,78),30,CREAM)
-	words(bold,ProjectSettings.get_setting("application/config/version","1.6.2.0"),Vector2(w-inset,76),20,CREAM,true)
+	words(bold,ProjectSettings.get_setting("application/config/version","1.6.3.0"),Vector2(w-inset,76),20,CREAM,true)
 	var base=h-87.
 	words(bold,"EGY NYÁRI DÉLELŐTT",Vector2(inset,base-139),16,HONEY)
 	words(header,"Kaptár a réten",Vector2(inset-3,base-58),73,CREAM)
